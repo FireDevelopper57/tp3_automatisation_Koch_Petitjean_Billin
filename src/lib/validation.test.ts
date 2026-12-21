@@ -46,7 +46,7 @@ describe("validateExcuse", () => {
     const result = validateExcuse({
       texte: "Ça marchait sur ma machine",
       categorie: "PROD",
-      auteur: "",
+      auteur: "A",
     });
     expect(result).toMatchObject({ ok: true, value: { auteur: null } });
   });
