@@ -127,6 +127,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="ajout des étapes pour sonarqube" />
     <MESSAGE value="ajout des test corriger" />
-    <option name="LAST_COMMIT_MESSAGE" value="ajout des test corriger" />
+    <MESSAGE value="correction des erreurs signalé par sonar" />
+    <option name="LAST_COMMIT_MESSAGE" value="correction des erreurs signalé par sonar" />
   </component>
 </project>
