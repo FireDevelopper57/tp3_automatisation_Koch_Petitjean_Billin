@@ -17,7 +17,7 @@ jobs:
         with:
           node-version: '22.x'
           cache: npm
-      - run: npm ci
+      - run: npm ci --ignore-scripts
       - run: npm run lint
       - run: npm run test:coverage
       - name: Cache SonarQube packages
@@ -30,4 +30,4 @@ jobs:
         uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8.5.1
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
-      - run: npm run build
+      - run: npm run build
