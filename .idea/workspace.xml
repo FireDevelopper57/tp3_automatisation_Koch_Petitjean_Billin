@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="92e49417-beba-4e33-8443-24395b37a1f9" name="Changes" comment="ajout des test corriger">
-      <change beforePath="$PROJECT_DIR$/sonar-project.properties" beforeDir="false" afterPath="$PROJECT_DIR$/sonar-project.properties" afterDir="false" />
+    <list default="true" id="92e49417-beba-4e33-8443-24395b37a1f9" name="Changes" comment="correction des erreurs signalé par sonar">
+      <change beforePath="$PROJECT_DIR$/.github/workflows/ci.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.github/workflows/ci.yml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -21,30 +21,30 @@
     <option name="PUSH_AUTO_UPDATE" value="true" />
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="feature/sonar" />
+        <entry key="$PROJECT_DIR$" value="feature/F2-tests" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000000152758" />
-      <entry key="MS500" value="1.008734390023795" />
-      <entry key="S2" value="2.48651269471232" />
-      <entry key="S5" value="8.175026159783311" />
-      <entry key="S10" value="14.495378686893131" />
-      <entry key="S30" value="26.876367183539006" />
-      <entry key="S60" value="42.6817514867241" />
-      <entry key="M2" value="62.218504762163604" />
-      <entry key="M5" value="84.20068483598415" />
-      <entry key="M10" value="95.32300612424861" />
-      <entry key="M15" value="99.73865450314318" />
-      <entry key="M30" value="104.60544251437119" />
-      <entry key="H1" value="107.23136864655845" />
-      <entry key="H2" value="108.59711574028306" />
-      <entry key="H4" value="109.29382053211484" />
-      <entry key="D1" value="109.88163719083876" />
-      <entry key="W1" value="109.98307460229861" />
+      <entry key="MS100" value="1.3778103629743237" />
+      <entry key="MS500" value="2.5603659821351723" />
+      <entry key="S2" value="3.48778714034712" />
+      <entry key="S5" value="3.7776309338903515" />
+      <entry key="S10" value="3.8866559023396463" />
+      <entry key="S30" value="4.689901036375966" />
+      <entry key="S60" value="12.424432865423412" />
+      <entry key="M2" value="43.37167175136921" />
+      <entry key="M5" value="125.48794165820155" />
+      <entry key="M10" value="208.0582337475534" />
+      <entry key="M15" value="267.1034726745698" />
+      <entry key="M30" value="375.3006986474693" />
+      <entry key="H1" value="466.19884623828847" />
+      <entry key="H2" value="526.7736522901286" />
+      <entry key="H4" value="561.9750575425146" />
+      <entry key="D1" value="594.2107473567863" />
+      <entry key="W1" value="600.0228536828879" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -66,23 +66,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.895025070942029" />
-      <entry key="MS500" value="0.9866410363910932" />
-      <entry key="S2" value="2.473456591607769" />
-      <entry key="S5" value="8.15727855311481" />
-      <entry key="S10" value="14.479174286849727" />
-      <entry key="S30" value="26.865912169226497" />
-      <entry key="S60" value="42.673182016721206" />
-      <entry key="M2" value="62.212133105125346" />
-      <entry key="M5" value="84.19718476346607" />
-      <entry key="M10" value="95.32101285203908" />
-      <entry key="M15" value="99.73726101304962" />
-      <entry key="M30" value="104.60471007236383" />
-      <entry key="H1" value="107.23099278082658" />
-      <entry key="H2" value="108.59692529747309" />
-      <entry key="H4" value="109.29372467028494" />
-      <entry key="D1" value="109.88162112379203" />
-      <entry key="W1" value="109.98307230478532" />
+      <entry key="MS100" value="1.3062630250343732" />
+      <entry key="MS500" value="2.534103042397277" />
+      <entry key="S2" value="3.4785764375050015" />
+      <entry key="S5" value="3.773601530468406" />
+      <entry key="S10" value="3.884575860444641" />
+      <entry key="S30" value="4.68909653626035" />
+      <entry key="S60" value="12.423453890386412" />
+      <entry key="M2" value="43.36974028836713" />
+      <entry key="M5" value="125.48530494028128" />
+      <entry key="M10" value="208.0558034656677" />
+      <entry key="M15" value="267.1012551714107" />
+      <entry key="M30" value="375.2990014682877" />
+      <entry key="H1" value="466.19773904786496" />
+      <entry key="H2" value="526.7730107475928" />
+      <entry key="H4" value="561.9747109689968" />
+      <entry key="D1" value="594.2106856337704" />
+      <entry key="W1" value="600.0228447629928" />
     </decayedShown>
   </component>
   <component name="ProjectLevelVcsManager">
@@ -114,7 +114,8 @@
   "keyToString": {
     "SONARLINT_PRECOMMIT_ANALYSIS": "true",
     "copilot.chat.legacySessionMetadata.migrated": "true",
-    "git-widget-placeholder": "feature/F2-tests",
+    "copilot.sensitive.folder.allow.file_read.//wsl_localhost/Ubuntu/_github/workflows": "true",
+    "git-widget-placeholder": "feature/deploy",
     "node.js.selected.package.tslint": "(autodetect)",
     "ts.external.directory.path": "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2026.2.3\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external"
   }
@@ -125,6 +126,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="ajout des étapes pour sonarqube" />
     <MESSAGE value="ajout des test corriger" />
-    <option name="LAST_COMMIT_MESSAGE" value="ajout des test corriger" />
+    <MESSAGE value="correction des erreurs signalé par sonar" />
+    <option name="LAST_COMMIT_MESSAGE" value="correction des erreurs signalé par sonar" />
   </component>
 </project>
