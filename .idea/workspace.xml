@@ -4,52 +4,47 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f554a775-f51e-453e-877f-7db91cb357a7" name="Changes" comment="ajout du workflow partie 3" />
+    <list default="true" id="92e49417-beba-4e33-8443-24395b37a1f9" name="Changes" comment="ajout des test corriger">
+      <change beforePath="$PROJECT_DIR$/sonar-project.properties" beforeDir="false" afterPath="$PROJECT_DIR$/sonar-project.properties" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_//wsl.localhost/Ubuntu/home/jimmy/TP/automatisation/tp3_automatisation_Koch_Petitjean_Billin" value="3NroJxyN9451vBCAEGWTi9cpk79" />
+    </persistenceIdMap>
+  </component>
   <component name="Git.Settings">
+    <option name="PUSH_AUTO_UPDATE" value="true" />
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="feature/ci" />
+        <entry key="$PROJECT_DIR$" value="feature/sonar" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
-    <option name="UPDATE_TYPE" value="REBASE" />
   </component>
-  <component name="GitHubPullRequestSearchHistory">{
-  &quot;lastFilter&quot;: {
-    &quot;state&quot;: &quot;OPEN&quot;,
-    &quot;assignee&quot;: &quot;FireDevelopper57&quot;
-  }
-}</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/FireDevelopper57/tp3_automatisation_Koch_Petitjean_Billin&quot;,
-    &quot;accountId&quot;: &quot;e38d67d7-6a95-4d65-bd3e-c9d76945b80b&quot;
-  }
-}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000000030469227" />
-      <entry key="S5" value="1.0003922333968547" />
-      <entry key="S10" value="1.0198049089023677" />
-      <entry key="S30" value="1.2735089624453568" />
-      <entry key="S60" value="1.5744898178489066" />
-      <entry key="M2" value="1.954343502361292" />
-      <entry key="M5" value="2.480429004019312" />
-      <entry key="M10" value="3.2979613886197883" />
-      <entry key="M15" value="4.271870825715858" />
-      <entry key="M30" value="6.534159541526078" />
-      <entry key="H1" value="8.665781039510108" />
-      <entry key="H2" value="10.146103211206139" />
-      <entry key="H4" value="11.020812352202428" />
-      <entry key="D1" value="11.829021473046486" />
-      <entry key="W1" value="11.975376700046805" />
+      <entry key="MS100" value="1.0000000000152758" />
+      <entry key="MS500" value="1.008734390023795" />
+      <entry key="S2" value="2.48651269471232" />
+      <entry key="S5" value="8.175026159783311" />
+      <entry key="S10" value="14.495378686893131" />
+      <entry key="S30" value="26.876367183539006" />
+      <entry key="S60" value="42.6817514867241" />
+      <entry key="M2" value="62.218504762163604" />
+      <entry key="M5" value="84.20068483598415" />
+      <entry key="M10" value="95.32300612424861" />
+      <entry key="M15" value="99.73865450314318" />
+      <entry key="M30" value="104.60544251437119" />
+      <entry key="H1" value="107.23136864655845" />
+      <entry key="H2" value="108.59711574028306" />
+      <entry key="H4" value="109.29382053211484" />
+      <entry key="D1" value="109.88163719083876" />
+      <entry key="W1" value="109.98307460229861" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -71,93 +66,65 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.4897101487934634" />
-      <entry key="MS500" value="0.8669375635146866" />
-      <entry key="S2" value="0.9649325486137182" />
-      <entry key="S5" value="0.9861429467883807" />
-      <entry key="S10" value="1.0107835110397283" />
-      <entry key="S30" value="1.2621365445384098" />
-      <entry key="S60" value="1.564457827208871" />
-      <entry key="M2" value="1.9473932652446275" />
-      <entry key="M5" value="2.4769478711311756" />
-      <entry key="M10" value="3.2960345478269852" />
-      <entry key="M15" value="4.270502938493605" />
-      <entry key="M30" value="6.5333902947076865" />
-      <entry key="H1" value="8.665356562288004" />
-      <entry key="H2" value="10.145876929475094" />
-      <entry key="H4" value="11.020695016842064" />
-      <entry key="D1" value="11.829001266210048" />
-      <entry key="W1" value="11.975373796443835" />
+      <entry key="MS100" value="0.895025070942029" />
+      <entry key="MS500" value="0.9866410363910932" />
+      <entry key="S2" value="2.473456591607769" />
+      <entry key="S5" value="8.15727855311481" />
+      <entry key="S10" value="14.479174286849727" />
+      <entry key="S30" value="26.865912169226497" />
+      <entry key="S60" value="42.673182016721206" />
+      <entry key="M2" value="62.212133105125346" />
+      <entry key="M5" value="84.19718476346607" />
+      <entry key="M10" value="95.32101285203908" />
+      <entry key="M15" value="99.73726101304962" />
+      <entry key="M30" value="104.60471007236383" />
+      <entry key="H1" value="107.23099278082658" />
+      <entry key="H2" value="108.59692529747309" />
+      <entry key="H4" value="109.29372467028494" />
+      <entry key="D1" value="109.88162112379203" />
+      <entry key="W1" value="109.98307230478532" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo">{
-  &quot;associatedIndex&quot;: 3,
-  &quot;fromUser&quot;: false
-}</component>
-  <component name="ProjectId" id="3NmXHS3JGOb7uczJWIYnYiFEudt" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="fusionEnabled" value="true" />
+        <option name="fusionTierId" value="balance" />
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="fusion" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+    <option name="version" value="1" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;SONARLINT_PRECOMMIT_ANALYSIS&quot;: &quot;true&quot;,
-    &quot;js.debugger.nextJs.config.created.client&quot;: &quot;true&quot;,
-    &quot;js.debugger.nextJs.config.created.server&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;//wsl.localhost/Ubuntu/home/jimmy/TP/automatisation/tp3_automatisation_Koch_Petitjean_Billin&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;npm.Next.js: server-side.executor&quot;: &quot;Run&quot;,
-    &quot;ts.external.directory.path&quot;: &quot;C:\\Program Files\\JetBrains\\IntelliJ IDEA 2026.2.3\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "SONARLINT_PRECOMMIT_ANALYSIS": "true",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "feature/F2-tests",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "ts.external.directory.path": "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2026.2.3\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external"
   }
-}</component>
-  <component name="RunManager" selected="npm.Next.js: server-side">
-    <configuration name="Next.js: debug client-side" type="JavascriptDebugType" uri="http://localhost:3000/">
-      <method v="2" />
-    </configuration>
-    <configuration name="Next.js: server-side" type="js.build_tools.npm">
-      <package-json value="$PROJECT_DIR$/package.json" />
-      <command value="run" />
-      <scripts>
-        <script value="dev" />
-      </scripts>
-      <node-interpreter value="project" />
-      <envs />
-      <method v="2" />
-    </configuration>
-  </component>
-  <component name="SharedIndexes">
-    <attachedChunks>
-      <set>
-        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
-        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-IU-263.8311.190" />
-      </set>
-    </attachedChunks>
-  </component>
+}]]></component>
   <component name="TaskManager">
-    <task active="true" id="Default" summary="Default task">
-      <changelist id="f554a775-f51e-453e-877f-7db91cb357a7" name="Changes" comment="" />
-      <created>1797853129954</created>
-      <option name="number" value="Default" />
-      <option name="presentableId" value="Default" />
-      <updated>1797853129954</updated>
-    </task>
     <servers />
   </component>
-  <component name="TypeScriptGeneratedFilesManager">
-    <option name="version" value="3" />
-  </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="ajout du workflow partie 3" />
-    <option name="LAST_COMMIT_MESSAGE" value="ajout du workflow partie 3" />
+    <MESSAGE value="ajout des étapes pour sonarqube" />
+    <MESSAGE value="ajout des test corriger" />
+    <option name="LAST_COMMIT_MESSAGE" value="ajout des test corriger" />
   </component>
 </project>
